@@ -10,7 +10,7 @@ The setup includes:
 - **EC2 instances** deployed in both subnets to test connectivity and isolation  
 
 The public EC2 (bastion host) acts as a secure entry point, while the private EC2 is isolated from the internet and only reachable internally. ICMP (ping) and SSH were used to validate connectivity.  
-
+ 
 <br>
 
 
